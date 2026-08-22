@@ -1,6 +1,6 @@
 import requests
 import os
-import install as install
+import python.install as install
 from typing import List
 
 INSTALLED_PATH = "EXISTS.TRUE"
