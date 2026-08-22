@@ -1,1 +1,5 @@
 KEY
+pyvenv.cfg
+lib
+include
+bin
