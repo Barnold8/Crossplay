@@ -5,3 +5,4 @@ include
 bin
 *__py*
 *.TRUE
+STEAM_ID
