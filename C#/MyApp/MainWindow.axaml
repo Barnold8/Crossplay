@@ -5,5 +5,16 @@
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="MyApp.MainWindow"
         Title="MyApp">
-    Welcome to Avalonia!
+
+    <StackPanel Name="Main">
+            
+        <StackPanel Name="Users">
+             
+        </StackPanel>
+        
+        <Button Click="Add_User">Add User</Button>
+    </StackPanel>
+
+
+
 </Window>
