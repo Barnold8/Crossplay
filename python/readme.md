@@ -1,1 +1,1 @@
-This is a python play environment to test out the steam API as i have forgotten it
+The idea is to write this in C# so its easily usable for windows/linux users, assuming c# can run fine in Linux. If not, a better cross platform option will be picked
