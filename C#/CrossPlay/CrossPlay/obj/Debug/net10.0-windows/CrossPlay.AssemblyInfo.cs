@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CrossPlay")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d5bc36825dde6ec5686d6b2003f8f72e2542f075")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0ac6b2d9b62eeb9c044adf60125316d19d97aa40")]
 [assembly: System.Reflection.AssemblyProductAttribute("CrossPlay")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CrossPlay")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Code\\CrossPlay\\C#\\CrossPlay\\CrossPlay\\CrossPlay.csproj": {}
+    "D:\\Code\\Crossplay\\C#\\CrossPlay\\CrossPlay\\CrossPlay.csproj": {}
   },
   "projects": {
-    "D:\\Code\\CrossPlay\\C#\\CrossPlay\\CrossPlay\\CrossPlay.csproj": {
+    "D:\\Code\\Crossplay\\C#\\CrossPlay\\CrossPlay\\CrossPlay.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Code\\CrossPlay\\C#\\CrossPlay\\CrossPlay\\CrossPlay.csproj",
+        "projectUniqueName": "D:\\Code\\Crossplay\\C#\\CrossPlay\\CrossPlay\\CrossPlay.csproj",
         "projectName": "CrossPlay",
-        "projectPath": "D:\\Code\\CrossPlay\\C#\\CrossPlay\\CrossPlay\\CrossPlay.csproj",
+        "projectPath": "D:\\Code\\Crossplay\\C#\\CrossPlay\\CrossPlay\\CrossPlay.csproj",
         "packagesPath": "C:\\Users\\Bands\\.nuget\\packages\\",
-        "outputPath": "D:\\Code\\CrossPlay\\C#\\CrossPlay\\CrossPlay\\obj\\",
+        "outputPath": "D:\\Code\\Crossplay\\C#\\CrossPlay\\CrossPlay\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -29,8 +29,7 @@
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net10.0-windows": {
-            "framework": "net10.0-windows7.0",
+          "net10.0-windows7.0": {
             "targetAlias": "net10.0-windows",
             "projectReferences": {}
           }
@@ -48,8 +47,7 @@
         "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
-        "net10.0-windows": {
-          "framework": "net10.0-windows7.0",
+        "net10.0-windows7.0": {
           "targetAlias": "net10.0-windows",
           "imports": [
             "net461",
