@@ -1,1 +1,1 @@
-TBD
+The idea is to write this in C# so its easily usable for windows/linux users, assuming c# can run fine in Linux. If not, a better cross platform option will be picked
